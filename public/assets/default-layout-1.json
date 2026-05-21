@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "cols": 24,
+  "rows": 12,
+  "layoutRevision": 11,
+  "tiles": [
+    255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255,
+    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+  ],
+  "furniture": [
+    { "uid": "f-w01", "type": "HANGING_PLANT",    "col": 1,  "row": 0 },
+    { "uid": "f-w02", "type": "SMALL_PAINTING",   "col": 3,  "row": 0 },
+    { "uid": "f-w03", "type": "WHITEBOARD",       "col": 6,  "row": 0 },
+    { "uid": "f-w04", "type": "LARGE_PAINTING",   "col": 10, "row": 0 },
+    { "uid": "f-w05", "type": "SMALL_PAINTING_2", "col": 14, "row": 0 },
+    { "uid": "f-w06", "type": "CLOCK",            "col": 17, "row": 0 },
+    { "uid": "f-w07", "type": "SMALL_PAINTING",   "col": 19, "row": 0 },
+    { "uid": "f-w08", "type": "HANGING_PLANT",    "col": 22, "row": 0 },
+
+    { "uid": "f-d01", "type": "DESK_FRONT",       "col": 2,  "row": 3 },
+    { "uid": "f-p01", "type": "PC_FRONT_OFF",     "col": 3,  "row": 3 },
+    { "uid": "f-c01", "type": "CUSHIONED_BENCH",  "col": 3,  "row": 5 },
+
+    { "uid": "f-d02", "type": "DESK_FRONT",       "col": 6,  "row": 3 },
+    { "uid": "f-p02", "type": "PC_FRONT_OFF",     "col": 7,  "row": 3 },
+    { "uid": "f-c02", "type": "CUSHIONED_BENCH",  "col": 7,  "row": 5 },
+
+    { "uid": "f-d03", "type": "DESK_FRONT",       "col": 10, "row": 3 },
+    { "uid": "f-p03", "type": "PC_FRONT_OFF",     "col": 11, "row": 3 },
+    { "uid": "f-c03", "type": "CUSHIONED_BENCH",  "col": 11, "row": 5 },
+
+    { "uid": "f-d04", "type": "DESK_FRONT",       "col": 14, "row": 3 },
+    { "uid": "f-p04", "type": "PC_FRONT_OFF",     "col": 15, "row": 3 },
+    { "uid": "f-c04", "type": "CUSHIONED_BENCH",  "col": 15, "row": 5 },
+
+    { "uid": "f-d05", "type": "DESK_FRONT",       "col": 2,  "row": 8 },
+    { "uid": "f-p05", "type": "PC_FRONT_OFF",     "col": 3,  "row": 8 },
+    { "uid": "f-c05", "type": "CUSHIONED_BENCH",  "col": 3,  "row": 10 },
+
+    { "uid": "f-d06", "type": "DESK_FRONT",       "col": 6,  "row": 8 },
+    { "uid": "f-p06", "type": "PC_FRONT_OFF",     "col": 7,  "row": 8 },
+    { "uid": "f-c06", "type": "CUSHIONED_BENCH",  "col": 7,  "row": 10 },
+
+    { "uid": "f-d07", "type": "DESK_FRONT",       "col": 10, "row": 8 },
+    { "uid": "f-p07", "type": "PC_FRONT_OFF",     "col": 11, "row": 8 },
+    { "uid": "f-c07", "type": "CUSHIONED_BENCH",  "col": 11, "row": 10 },
+
+    { "uid": "f-d08", "type": "DESK_FRONT",       "col": 14, "row": 8 },
+    { "uid": "f-p08", "type": "PC_FRONT_OFF",     "col": 15, "row": 8 },
+    { "uid": "f-c08", "type": "CUSHIONED_BENCH",  "col": 15, "row": 10 },
+
+    { "uid": "f-l01", "type": "SOFA_FRONT",       "col": 19, "row": 7 },
+    { "uid": "f-l02", "type": "SOFA_SIDE",        "col": 18, "row": 8 },
+    { "uid": "f-l03", "type": "COFFEE_TABLE",     "col": 19, "row": 8 },
+    { "uid": "f-l04", "type": "SOFA_SIDE:left",   "col": 21, "row": 8 },
+    { "uid": "f-l05", "type": "COFFEE",           "col": 19, "row": 9 },
+    { "uid": "f-l06", "type": "PLANT_2",          "col": 22, "row": 6 },
+
+
+    { "uid": "f-n01", "type": "WATER_COOLER",     "col": 20, "row": 0 },
+    { "uid": "f-n02", "type": "WATER_COOLER",     "col": 21, "row": 0 },
+    { "uid": "f-n04", "type": "BEANBAG",          "col": 22, "row": 8 },
+    { "uid": "f-n05", "type": "STICKY_NOTES",     "col": 4,  "row": 4 },
+    { "uid": "f-n06", "type": "PIZZA_BOX",        "col": 19, "row": 8 },
+    { "uid": "f-n07", "type": "BANANA",           "col": 20, "row": 9 },
+
+    { "uid": "f-r04", "type": "LARGE_PLANT",        "col": 17, "row": 2 },
+    { "uid": "f-r01", "type": "WOODEN_CHAIR_FRONT", "col": 19, "row": 3 },
+    { "uid": "f-r02", "type": "SMALL_TABLE_FRONT",  "col": 20, "row": 3 },
+    { "uid": "f-r03", "type": "WOODEN_CHAIR_FRONT", "col": 22, "row": 3 }
+  ]
+}
